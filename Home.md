@@ -8,8 +8,7 @@
 <html>
 <body>
 <div align="left">
-<br/><br/><img src="http://ww4.sinaimg.cn/bmiddle/5e602ecejw1erd6p27d5zg209y07r7wh.jpg"/>
-
+<br/><br/><img src="http://p3.pstatp.com/large/7f50001f5a96f1e841e"/>
 </div>
 </body>
 </html>
