@@ -5,10 +5,3 @@
 
 
      事实上，这是一个特别的世界，无论我们做出多轰轰烈烈的事情，我们都只是一个平凡的人。
-<html>
-<body>
-<div align="left">
-<br/><br/><img src="http://p3.pstatp.com/large/7f50001f5a96f1e841e"/>
-</div>
-</body>
-</html>
