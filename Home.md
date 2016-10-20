@@ -1,2 +1,7 @@
-___**### ## # Welcome to the information-management wiki!**
-![](<img src="http://m1.sinaimg.cn/maxwidth.640/m1.sinaimg.cn/a8e7491982d2e6a64ddc9d6820328d40_250_282.gif"/>)
+        我们对这个世界抱有最多的期待，同时，我们对这个世界又投以最大的恶意。
+
+
+             我们以为这不过是只是一个平凡的世界，所以一定要去做一个特别的人。
+
+
+     事实上，这是一个特别的世界，无论我们做出多轰轰烈烈的事情，我们都只是一个平凡的人。
